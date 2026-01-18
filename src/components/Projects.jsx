@@ -73,6 +73,42 @@ export const Projects = () => {
 
                 </motion.div>
 
+                <motion.div className="project-card" variants={fadeInUp} whileHover={{ y: -10, transition: { duration: 0.2 } }}>
+                    
+                    <motion.div className="project-image" style={{backgroundImage: "url('/projects/webscrapingdasboard.png')"}} whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} />
+                        <h3> Market Intelligence & Web Scraping</h3>
+                        <p> 
+                            Developed an End-to-End Business Intelligence solution to automate price monitoring for e-commerce. Built a Python bot using Selenium to scrape data from major wholesalers (Alibaba), implemented an ETL pipeline with Pandas for data cleaning, and deployed an interactive Streamlit dashboard for real-time market analysis.
+                        </p>
+                        <div className="project-tech">
+                            <span>Python</span>
+                            <span>Selenium</span>
+                            <span>Streamlit</span>
+                             <span>Pandas</span>
+                              <span>ETL</span>
+                        </div>
+                    
+
+                </motion.div>
+
+                <motion.div className="project-card" variants={fadeInUp} whileHover={{ y: -10, transition: { duration: 0.2 } }}>
+                    
+                    <motion.div className="project-image" style={{backgroundImage: "url('/projects/marketwatchai.png')"}} whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} />
+                        <h3> MarketWatch AI - E-commerce Automation System</h3>
+                        <p> 
+                            Developed a Full Stack solution to automate inventory management. Built a Django REST API to handle complex data modeling and a React (Vite) frontend for real-time control. The system features a custom Python bot (Playwright) that scrapes supplier data and uses Pillow to mathematically center and optimize thousands of product images (WebP), reducing manual work by 100%.
+                        </p>
+                        <div className="project-tech">
+                            <span>React</span>
+                            <span>Django</span>
+                            <span>Python</span>
+                             <span>Playwright</span>
+                              <span>Image Processing</span>
+                        </div>
+                    
+
+                </motion.div>
+
              </motion.div>
 
     </motion.section>

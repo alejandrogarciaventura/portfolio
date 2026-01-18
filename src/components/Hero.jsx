@@ -32,7 +32,7 @@ export const Hero = () => {
 
                     <motion.h1 className="glitch" variants={fadeInUp} whileHover={{ scale: 1.02 }}> Alejandro García Ventura </motion.h1>
                     <motion.h2 className="hero-subtitle"> Software Engineer </motion.h2>
-                    <motion.p className="hero-description">Recently graduated Software Engineer with solid knowledge in software development, databases, and web development. Seeking an opportunity to apply and further develop my technical and analytical skills. I am eager to join a team where I can contribute with innovative solutions, learn from experienced professionals, and grow within the field of information technology.</motion.p>
+                    <motion.p className="hero-description">Software Engineer & Web Developer focused on React and the JavaScript ecosystem. I combine a passion for dynamic user interfaces with solid technical skills in Backend (Python/Django). This allows me to understand the full development lifecycle and collaborate effectively with cross-functional teams. I am seeking a challenging environment where I can contribute impactful solutions—from process automation to UI design—while continuing my professional growth.</motion.p>
                     
                     <motion.div className="cta-buttons" variants={staggerContainer}>
                         <motion.a href="#projects" className="cta-primary" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}> View my Work </motion.a>
@@ -58,7 +58,7 @@ export const Hero = () => {
   origin: "🌍 Jalisco, Mexico",
   role: "Software Engineer",
   stack: {
-    languages: ["JavaScript", "PHP", "SQL", "Python", "C", "C++"],
+    languages: ["JavaScript", "React", "SQL", "Python", "C", "C++"],
     frameworks: ["React", "Flask", "Tailwind CSS"],
   },
   traits: [
